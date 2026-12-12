@@ -1,0 +1,190 @@
+ <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Eddie Relógios | São Luís - MA</title>
+<meta name="description" content="Relógios masculinos e femininos selecionados, com atendimento personalizado em São Luís - MA. Peça o seu orçamento pelo WhatsApp.">
+<meta name="theme-color" content="#f7f4ee">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.className+=' js'</script>
+</head>
+<body>
+
+<div class="loader" id="loader" aria-hidden="true"><span class="loader__logo">EDDIE</span><span class="loader__bar"></span></div>
+
+<div class="sp" id="sp" aria-hidden="true"></div>
+<header class="hd" id="hd">
+  <a href="#topo" class="logo" aria-label="Eddie Relógios, início">EDDIE<small>Relógios</small></a>
+  <div class="hd__r">
+    <a class="btn" href="#contato">Pedir orçamento</a>
+    <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<nav class="menu" id="menu" aria-label="Menu principal">
+  <ul>
+    <li style="--i:0"><a href="#colecao">Coleção</a></li>
+    <li style="--i:1"><a href="#descubra">Descubra o seu</a></li>
+    <li style="--i:2"><a href="#personalize">Personalize</a></li>
+    <li style="--i:3"><a href="#como">Como funciona</a></li>
+    <li style="--i:4"><a href="#perguntas">Perguntas</a></li>
+    <li style="--i:5"><a href="#contato">Contato</a></li>
+  </ul>
+  <a class="btn" href="#contato">Pedir orçamento</a>
+</nav>
+
+<main>
+<section class="hero" id="topo" aria-label="Destaques">
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow">Relógios selecionados</p>
+      <h1 class="big" data-words>O tempo merece um bom anfitrião.</h1>
+      <p class="lead">Relógios <span class="rot" id="rot" aria-hidden="true"><span class="on">masculinos</span><span>femininos</span><span>clássicos</span><span>desportivos</span></span> com atendimento individual pelo WhatsApp.</p>
+      <ul class="ticks"><li>Orçamento sem compromisso</li><li>Fotos e detalhes antes de decidir</li></ul>
+      <div class="hero__act"><a class="btn" href="#colecao">Ver coleção</a><a class="btn btn--ghost" href="#contato">Pedir orçamento</a></div>
+    </div>
+    <div class="stage" aria-roledescription="carrossel" aria-label="Destaques">
+      <div class="stage__frame">
+        <figure class="slide on" data-title="Atendimento" data-text="Conversa direta e sem pressa.">
+          <img src="img/slider-1.webp" style="--pos:45% 30%" width="1448" height="1086" fetchpriority="high" alt="Homem de camisa preta sentado numa loja de relógios, com um relógio prateado de mostrador preto no pulso.">
+        </figure>
+        <figure class="slide" data-title="Orientação" data-text="Ajuda para escolher o relógio certo.">
+          <img src="img/slider-2.webp" style="--pos:50% 25%" width="1536" height="1024" alt="Mulher sorridente de camisa preta e cabelo preso, numa loja de relógios, com um relógio prateado no pulso.">
+        </figure>
+        <figure class="slide" data-title="Dourado" data-text="Mostrador champanhe e data às seis horas.">
+          <img src="img/slider-3-card-1.webp" width="1254" height="1254" alt="Relógio dourado clássico com mostrador champanhe, algarismos romanos e data, apoiado numa mão com luva branca sobre madeira.">
+        </figure>
+        <figure class="slide" data-title="Ouro rosa" data-text="Vidro facetado e bracelete de couro azul.">
+          <img src="img/slider-4-card-2.webp" width="1254" height="1254" alt="Relógio feminino em ouro rosa com mostrador azul-marinho facetado, cristais e bracelete de couro azul, sobre madeira.">
+        </figure>
+        <div class="stage__cap" aria-live="polite"><small id="capN">Slide 01 de 04</small><strong id="capT">Atendimento</strong><span id="capX">Conversa direta e sem pressa.</span></div>
+      </div>
+      <div class="hero__bar">
+        <div class="dots" id="dots" role="group" aria-label="Escolher slide"></div>
+        <div class="ctrl"><button class="arr" id="prev" type="button" aria-label="Slide anterior">&larr;</button><span class="cnt"><b id="cur">01</b> / 04</span><button class="arr" id="next" type="button" aria-label="Próximo slide">&rarr;</button></div>
+      </div>
+      <ul class="lines pitch" id="pitch" aria-live="polite"></ul>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee__t" id="marqIn"></div></div>
+
+<section class="facts" aria-label="Diferenciais"><div class="wrap facts__g">
+  <p class="rv"><strong>WhatsApp</strong><span>Atendimento direto</span></p>
+  <p class="rv"><strong>Orçamento</strong><span>Sem compromisso</span></p>
+  <p class="rv"><strong>Modelos</strong><span>Masculinos e femininos</span></p>
+  <p class="rv"><strong>Frete grátis</strong><span>Durante todo dezembro</span></p>
+</div></section>
+
+<section class="sec light" id="colecao"><div class="wrap">
+  <p class="eyebrow rv">Coleção</p>
+  <h2 class="big" data-words>Escolha o relógio que combina com você.</h2>
+  <div class="chips" id="chips" role="group" aria-label="Filtrar coleção">
+    <button type="button" class="on" data-f="todos">Todos</button><button type="button" data-f="classico">Clássicos</button><button type="button" data-f="desportivo">Desportivos</button>
+  </div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="sec dark" id="descubra"><div class="wrap two">
+  <div>
+    <p class="eyebrow rv">Descubra o seu</p>
+    <h2 class="big" data-words>Qual relógio tem a sua cara?</h2>
+    <div class="qz" id="qz">
+      <div class="qz__dots" id="qzDots"><i class="on"></i><i></i></div>
+      <p class="qz__q" id="qzQ"></p>
+      <div class="chips" id="qzOpts"></div>
+      <div id="qzRes" hidden>
+        <ul class="lines" id="qzOut"></ul>
+        <div class="qz__act">
+          <a class="btn" id="qzWa" href="#" target="_blank" rel="noopener">Pedir orçamento</a>
+          <button class="btn btn--ghost" id="qzSee" type="button">Ver na coleção</button>
+          <button class="btn btn--ghost" id="qzAgain" type="button">Refazer</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <figure class="pick" id="pick"><img id="qImg" src="img/slider-3-card-1.webp" width="600" height="600" loading="lazy" alt="Relógio dourado clássico com mostrador champanhe"><figcaption id="qCap">Clássico Dourado</figcaption></figure>
+</div></section>
+
+<section class="sec" id="personalize"><div class="wrap two">
+  <div>
+    <p class="eyebrow rv">Personalize</p>
+    <h2 class="big" data-words>Veja o seu relógio antes de pedir.</h2>
+    <p class="lead rv">Escolha o mostrador e a caixa e escreva um nome ou data para gravar. A prévia é ilustrativa.</p>
+    <label style="margin-top:1.4rem">Gravação<input id="cfText" maxlength="18" value="Para João · 2027" autocomplete="off"></label>
+    <div class="sw" id="cfDial"><span>Mostrador</span>
+      <button type="button" class="on" data-c="#111418" data-f="#cdb78a" style="--c:#111418" aria-label="Preto"></button>
+      <button type="button" data-c="#e8dcc0" data-f="#3a3020" style="--c:#e8dcc0" aria-label="Champanhe"></button>
+      <button type="button" data-c="#16243f" data-f="#e8d9b0" style="--c:#16243f" aria-label="Azul-noite"></button>
+      <button type="button" data-c="#12382b" data-f="#e8d9b0" style="--c:#12382b" aria-label="Verde"></button></div>
+    <div class="sw" id="cfCase"><span>Caixa</span>
+      <button type="button" class="on" data-c="#c9ccd1" style="--c:#c9ccd1" aria-label="Aço"></button>
+      <button type="button" data-c="#cdb78a" style="--c:#cdb78a" aria-label="Dourado"></button>
+      <button type="button" data-c="#d9a08c" style="--c:#d9a08c" aria-label="Ouro rosa"></button></div>
+    <a class="btn" id="cfWa" href="#" target="_blank" rel="noopener" style="margin-top:1.6rem">Pedir com esta gravação</a>
+  </div>
+  <div class="cfbox" id="cfBox">
+    <svg viewBox="0 0 300 300" role="img" aria-label="Prévia ilustrativa do relógio">
+      <rect x="112" y="0" width="76" height="300" rx="14" fill="#2a2724"/>
+      <circle cx="150" cy="150" r="112" class="cf-case"/>
+      <circle cx="150" cy="150" r="98" fill="none" stroke="rgba(0,0,0,.25)" stroke-width="3"/>
+      <circle cx="150" cy="150" r="90" class="cf-dial"/>
+      <g class="cf-fg" stroke-width="3" stroke-linecap="round"><path d="M150 68v14M150 218v14M68 150h14M218 150h14"/><path d="M150 150L116 128" stroke-width="5"/><path d="M150 150L190 108" stroke-width="4"/></g>
+      <text x="150" y="108" text-anchor="middle" font-size="11" letter-spacing="3" class="cf-tx" font-family="Cormorant Garamond,Georgia,serif">EDDIE</text>
+      <text id="cfOut" x="150" y="200" text-anchor="middle" font-size="13" font-style="italic" class="cf-tx" font-family="Cormorant Garamond,Georgia,serif">Para João · 2027</text>
+      <g class="sec-hand"><path d="M150 168V74" stroke="#b5483c" stroke-width="2"/></g>
+      <circle cx="150" cy="150" r="5" class="cf-case"/>
+    </svg>
+  </div>
+</div></section>
+
+<section class="sec dark" id="como"><div class="wrap">
+  <p class="eyebrow rv">Como funciona</p>
+  <h2 class="big" data-words>Do primeiro contato ao seu pulso.</h2>
+  <ol class="steps">
+    <li class="rv"><h3>Escolha</h3><p>Navegue pela coleção e veja os detalhes de cada relógio.</p></li>
+    <li class="rv"><h3>Peça o orçamento</h3><p>Um toque e a conversa abre no WhatsApp com o modelo escolhido.</p></li>
+    <li class="rv"><h3>Confirme</h3><p>Combinamos valor, prazo e forma de entrega, sem compromisso.</p></li>
+    <li class="rv"><h3>Receba</h3><p>O relógio chega embalado e pronto para presentear ou usar.</p></li>
+  </ol>
+</div></section>
+
+<section class="sec light" id="perguntas"><div class="wrap">
+  <p class="eyebrow rv">Perguntas</p>
+  <h2 class="big" data-words>Ainda com dúvidas?</h2>
+  <div class="faq" id="faq">
+    <details><summary>Como peço um orçamento?</summary><p>Toque em “Pedir orçamento” no relógio que você gostou. Abrimos o WhatsApp com a mensagem já escrita.</p></details>
+    <details><summary>Posso ver o relógio antes de decidir?</summary><p>Sim. Enviamos fotos e vídeos adicionais pelo WhatsApp antes de fechar o pedido.</p></details>
+    <details><summary>Os relógios têm garantia?</summary><p>Informamos as condições de garantia de cada modelo no momento do orçamento.</p></details>
+    <details><summary>Quanto tempo demora a entrega?</summary><p>O prazo depende do modelo e do seu endereço. Confirmamos tudo na conversa.</p></details>
+    <details><summary>Posso trocar o bracelete ou o tamanho?</summary><p>Na maioria dos modelos sim. Diga o que você precisa e verificamos.</p></details>
+  </div>
+</div></section>
+
+<section class="sec dark" id="contato"><div class="wrap two">
+  <div>
+    <p class="eyebrow rv">Contato</p>
+    <h2 class="big" data-words>Fale conosco pelo WhatsApp.</h2>
+    <p class="lead rv">Preencha abaixo e a conversa abre com a sua mensagem pronta.</p>
+  </div>
+  <form id="form" novalidate>
+    <label>Nome<input id="fNome" type="text" autocomplete="name" required></label>
+    <label>Relógio de interesse<select id="fRel"></select></label>
+    <label>Mensagem<textarea id="fMsg" placeholder="Conte o que você procura"></textarea></label>
+    <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+  </form>
+</div></section>
+</main>
+
+<footer class="ft"><div class="wrap"><span>&copy; <span id="yr">2026</span> Eddie Relógios · São Luís - MA</span><a href="https://www.instagram.com/eddierelogios" target="_blank" rel="noopener">@eddierelogios</a></div></footer>
+<a class="wa" id="wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
