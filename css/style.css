@@ -41,8 +41,9 @@ ul,ol{list-style:none}
 .js .rv.in{opacity:1;transform:none}
 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em;margin-bottom:-.12em}
 .w>span{display:inline-block}
-.js .w>span{transform:translateY(115%);transition:transform .9s var(--ease);transition-delay:calc(var(--i)*70ms)}
-.js .in .w>span,.js .slide.on .w>span{transform:none}
+.js .w>span{opacity:0;transform:translateY(115%);transition:transform 1s var(--ease),opacity 1s ease;transition-delay:calc(var(--i)*230ms)}
+.js .hero .w>span{transition-delay:calc(var(--i)*230ms + .45s)}
+.js .in .w>span,.js .slide.on .w>span{opacity:1;transform:none}
 
 /* Loader */
 .loader{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:var(--bg);transition:transform 1s var(--ease) .15s}

@@ -10,10 +10,10 @@
   var WATCHES = [
     { n: 'Clássico Dourado', c: 'classico', t: 'Dourado', img: 'slider-3-card-1', alt: 'Relógio dourado clássico com mostrador champanhe, algarismos romanos e data, numa mão com luva branca.', d: 'Mostrador champanhe, algarismos romanos e data.' },
     { n: 'Rosé Azul-noite', c: 'classico', t: 'Ouro rosa', img: 'slider-4-card-2', alt: 'Relógio feminino de ouro rosa com mostrador azul facetado, cristais e bracelete de couro azul.', d: 'Vidro facetado, cristais e bracelete de couro.' },
-    { n: 'Verde Oceano', c: 'desportivo', t: 'Aço', img: 'card-3', alt: 'Relógio de aço com mostrador e moldura verdes e bracelete prateado, sobre madeira.', d: 'Moldura giratória verde e bracelete de aço.' },
+    { n: 'Verde Oceano', c: 'moderno', t: 'Aço', img: 'card-3', alt: 'Relógio de aço com mostrador e moldura verdes e bracelete prateado, sobre madeira.', d: 'Moldura giratória verde e bracelete de aço.' },
     { n: 'Cronógrafo Couro', c: 'classico', t: 'Couro', img: 'card-4', alt: 'Cronógrafo de mostrador branco com caixa prateada e bracelete de couro castanho, sobre madeira.', d: 'Mostrador branco com subdials e couro marrom.' },
-    { n: 'Turbo Racing', c: 'desportivo', t: 'Preto', img: 'card-5', alt: 'Relógio preto com mostrador em forma de roda desportiva e detalhe verde, numa mão com luva branca.', d: 'Mostrador inspirado numa roda de carro esportivo.' },
-    { n: 'Esqueleto Mecânico', c: 'desportivo', t: 'Automático', img: 'card-6', alt: 'Relógio automático esqueleto com mecanismo dourado à vista, moldura taquímetro preta e bracelete de aço.', d: 'Mecanismo dourado à vista e moldura taquímetro.' }
+    { n: 'Turbo Racing', c: 'moderno', t: 'Preto', img: 'card-5', alt: 'Relógio preto com mostrador em forma de roda de carro e detalhe verde, numa mão com luva branca.', d: 'Mostrador inspirado numa roda de carro.' },
+    { n: 'Esqueleto Mecânico', c: 'moderno', t: 'Automático', img: 'card-6', alt: 'Relógio automático esqueleto com mecanismo dourado à vista, moldura taquímetro preta e bracelete de aço.', d: 'Mecanismo dourado à vista e moldura taquímetro.' }
   ];
 
   function wa(msg) { return 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent(msg); }
@@ -34,7 +34,8 @@
     if (started) return; started = true;
     loader.classList.add('done');
     if (!menu.classList.contains('open')) document.body.classList.remove('lock');
-    setTimeout(function () { loader.style.display = 'none'; initReveal(); }, 1300);
+    initReveal();
+    setTimeout(function () { loader.style.display = 'none'; }, 1300);
     slider.play();
   }
   document.body.classList.add('lock');
@@ -118,7 +119,7 @@
   /* Coleção */
   var grid = $('#grid');
   grid.innerHTML = WATCHES.map(function (w, i) {
-    var cat = w.c === 'classico' ? 'Clássico' : 'Esportivo';
+    var cat = w.c === 'classico' ? 'Clássico' : 'Moderno';
     var tags = [w.t, cat, 'Orçamento no WhatsApp'].map(function (t) { return '<li>' + t + '</li>'; }).join('');
     return '<article class="card" data-c="' + w.c + '" style="--i:' + i + '">' +
       '<div class="card__img"><img src="' + img(w) + '" width="600" height="630" loading="lazy" alt="' + w.alt + '"></div>' +
@@ -202,7 +203,7 @@
 
   /* Teste: descubra o seu relógio */
   var COLORS = ['Dourado', 'Prata', 'Escuro', 'Colorido'];
-  var QM = { 'Clássico': [0, 3, 5, 1], 'Esportivo': [5, 2, 4, 2], 'Delicado': [1, 3, 1, 1], 'Diferente': [5, 5, 4, 2] };
+  var QM = { 'Clássico': [0, 3, 5, 1], 'Moderno': [5, 2, 4, 2], 'Delicado': [1, 3, 1, 1], 'Diferente': [5, 5, 4, 2] };
   var qQ = $('#qzQ'), qO = $('#qzOpts'), qR = $('#qzRes'), qD = $$('#qzDots i'), qImg = $('#qImg'), qCap = $('#qCap'), qStyle = '', qFound = 0;
   function qOpts(list, cb) {
     qO.innerHTML = list.map(function (t) { return '<button type="button">' + t + '</button>'; }).join('');
